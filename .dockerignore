@@ -1,0 +1,25 @@
+# Version control and local tooling
+.git
+.gitignore
+.github
+.venv
+venv
+__pycache__
+*.py[cod]
+.pytest_cache
+.ruff_cache
+.mypy_cache
+
+# Secrets and local data
+.env
+*.log
+data/
+uploads/
+models/
+
+# Not needed in the image
+tests/
+README.md
+docker-compose.yml
+Dockerfile
+.dockerignore
