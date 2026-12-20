@@ -1,14 +1,18 @@
 # Enterprise-DocuMind
 
-\## 📸 Live Demo \& API Preview
+## 🎥 Architecture Walkthrough & Design Decisions (2-Min Video)
 
-\### Chat Interface \& Citations (Streamlit UI)
+https://github.com
 
-!\[Chat Interface](docs/ui-demo.png)
+## 📸 Live Demo & API Preview
 
-\### Interactive API Documentation (FastAPI Swagger)
+### Chat Interface & Citations (Streamlit UI)
 
-!\[API Docs](docs/api-docs.png)
+![Chat Interface](docs/ui-demo.png)
+
+### Interactive API Documentation (FastAPI Swagger)
+
+![API Docs](docs/api-docs.png)
 
 A production RAG pipeline with hybrid search and two-level caching.
 
