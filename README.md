@@ -2,7 +2,7 @@
 
 ## 🎥 Architecture Walkthrough & Design Decisions (2-Min Video)
 
-https://github.com
+https://github.com/Forsmin/enterprise-documind/raw/main/docs/enterprise_documind_demo.mp4
 
 ## 📸 Live Demo & API Preview
 
